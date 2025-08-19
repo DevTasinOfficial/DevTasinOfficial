@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Tauhidul Islam (DevTasinOfficial)
 
-<!--
-**DevTasinOfficial/DevTasinOfficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring **Web & Blockchain Developer** | 🌍 From Bangladesh  
 
-Here are some ideas to get you started:
+### 🌱 Currently Learning
+- HTML, CSS, JavaScript (Full-Stack Web Development Path)
+- Blockchain Development (Ethereum & Smart Contracts)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 Goals
+- Build real-world blockchain & AI-powered projects
+- Earn remotely and support my family while staying in Bangladesh
+- Become a professional developer and future entrepreneur
+
+### 📂 My Projects
+- [First Webpage](https://github.com/DevTasinOfficial/first-webpage)
+- [Survey Form](https://github.com/DevTasinOfficial/survey-form)
+- [Hotel Feedback Form](https://github.com/DevTasinOfficial/hotel-feedback-form)
+- [Event Hub](https://github.com/DevTasinOfficial/event-hub)
+- [Book Catalog Table](https://github.com/DevTasinOfficial/book-catalog-table)
+- [Calculus Final Exam Table](https://github.com/DevTasinOfficial/calculus-final-exam-table)
+
+### 📫 Connect with Me
+- GitHub: [DevTasinOfficial](https://github.com/DevTasinOfficial)
+- Email: *(your email if you want to share)*  
+
+---
+
+⭐️ *Thanks for visiting my profile! Follow my journey as I grow from web dev → blockchain developer → entrepreneur.*
